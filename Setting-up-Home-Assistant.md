@@ -1,4 +1,4 @@
-# MySensors configuration in Home Assistant
+## MySensors installation
 
 First, plug in the Dongle.
 
