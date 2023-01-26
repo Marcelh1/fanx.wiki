@@ -1,4 +1,3 @@
-# HW versions (important!)
 There are three versions of the dongle, V1.0 and "V2.0 chip antenna" and "V2.0 sma antenna". They use different bootloaders, same application software (Firmata or MySensors) can be used. It's however very important to select the right board in the Arduino IDE:
 
 V1.0 = Arduino micro
