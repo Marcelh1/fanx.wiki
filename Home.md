@@ -4,6 +4,8 @@ Welcome to the [FanX](https://fan-x.eu/product/fan%cb%a3-rf-usb-dongle-v2-0-sma-
 
 ![Preview](https://github.com/Marcelh1/fanx/blob/main/images/preview_animation.gif)
 
+![Preview](https://github.com/Marcelh1/fanx/blob/main/images/Sensors.png)
+
 This Wiki will provide information about:
 - Setting up the dongle in Home Assistant
 - Flash new software on the dongle
