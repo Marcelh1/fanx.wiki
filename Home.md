@@ -1,4 +1,4 @@
-Welcome to the [FanX](https://fan-x.eu/product/fan%cb%a3-rf-usb-dongle-v2-0-sma-antenna/) Wiki for home automation systems to improve the indoor air quality.
+Welcome to the FanX Wiki for home automation systems to improve the indoor air quality.
 
 ![usb dongle](https://github.com/Marcelh1/fanx/blob/main/images/high_q.png)
 
